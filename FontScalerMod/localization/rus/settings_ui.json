@@ -1,0 +1,11 @@
+{
+  "FONTSCALERMOD-MODE.title": "Режим размера текста",
+  "FONTSCALERMOD-MODE.percentage": "Проценты",
+  "FONTSCALERMOD-MODE.fixed": "Фиксированный",
+  "FONTSCALERMOD-MODE.description": "«Проценты» увеличивают весь текст. «Фиксированный» увеличивает мелкий текст до одного размера.",
+  "FONTSCALERMOD-SIZE.title": "Размер текста",
+  "FONTSCALERMOD-SIZE.description": "Настройте размер текста. В небольших полях он растет, только пока помещается.",
+  "FONTSCALERMOD-CARD_SIZE.title": "Размер текста на картах",
+  "FONTSCALERMOD-CARD_SIZE.description": "Настройте размер текста на картах. Текст никогда не выходит за пределы карты, поэтому длинный текст увеличивается меньше.",
+  "FONTSCALERMOD-CARD_SIZE.same": "Такой же"
+}

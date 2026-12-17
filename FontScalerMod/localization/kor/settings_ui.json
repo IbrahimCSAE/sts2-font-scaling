@@ -1,0 +1,11 @@
+{
+  "FONTSCALERMOD-MODE.title": "글자 크기 모드",
+  "FONTSCALERMOD-MODE.percentage": "비율",
+  "FONTSCALERMOD-MODE.fixed": "고정 크기",
+  "FONTSCALERMOD-MODE.description": "비율은 모든 글자를 키웁니다. 고정 크기는 작은 글자를 같은 크기로 키웁니다.",
+  "FONTSCALERMOD-SIZE.title": "글자 크기",
+  "FONTSCALERMOD-SIZE.description": "글자 크기를 조정합니다. 작은 칸에서는 들어가는 만큼만 커집니다.",
+  "FONTSCALERMOD-CARD_SIZE.title": "카드 글자 크기",
+  "FONTSCALERMOD-CARD_SIZE.description": "카드의 글자 크기를 조정합니다. 카드 밖으로 나가지 않으므로 긴 글은 덜 커집니다.",
+  "FONTSCALERMOD-CARD_SIZE.same": "동일"
+}

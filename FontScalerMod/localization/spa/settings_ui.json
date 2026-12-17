@@ -1,0 +1,11 @@
+{
+  "FONTSCALERMOD-MODE.title": "Modo de tamaño del texto",
+  "FONTSCALERMOD-MODE.percentage": "Porcentaje",
+  "FONTSCALERMOD-MODE.fixed": "Tamaño fijo",
+  "FONTSCALERMOD-MODE.description": "Porcentaje amplía todo el texto. Tamaño fijo amplía los textos más pequeños hasta un mismo tamaño.",
+  "FONTSCALERMOD-SIZE.title": "Tamaño del texto",
+  "FONTSCALERMOD-SIZE.description": "Ajusta el tamaño del texto. En los recuadros pequeños, solo crece hasta donde cabe.",
+  "FONTSCALERMOD-CARD_SIZE.title": "Texto de las cartas",
+  "FONTSCALERMOD-CARD_SIZE.description": "Ajusta el tamaño del texto de las cartas. Nunca se sale de la carta, así que los textos largos crecen menos.",
+  "FONTSCALERMOD-CARD_SIZE.same": "Igual"
+}

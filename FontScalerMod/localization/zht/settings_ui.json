@@ -1,0 +1,11 @@
+{
+  "FONTSCALERMOD-MODE.title": "文字大小模式",
+  "FONTSCALERMOD-MODE.percentage": "百分比",
+  "FONTSCALERMOD-MODE.fixed": "固定大小",
+  "FONTSCALERMOD-MODE.description": "「百分比」會放大所有文字。「固定大小」會將較小的文字放大到同一大小。",
+  "FONTSCALERMOD-SIZE.title": "文字大小",
+  "FONTSCALERMOD-SIZE.description": "調整文字的大小。在較小的文字框中，文字只會放大到能容納的程度。",
+  "FONTSCALERMOD-CARD_SIZE.title": "卡牌文字大小",
+  "FONTSCALERMOD-CARD_SIZE.description": "調整卡牌上文字的大小。文字不會超出卡牌，因此長文字放大幅度較小。",
+  "FONTSCALERMOD-CARD_SIZE.same": "相同"
+}

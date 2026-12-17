@@ -1,7 +1,7 @@
 <Project>
     <!--
-      Fills Sts2Path and Sts2DataDir when not set (e.g. no local.props).
-      Override via local.props or MSBuild /p:Sts2Path=...
+      Finds the game folder (Sts2Path) when it is not set, and derives Sts2DataDir and ModsPath from it.
+      Override Sts2Path in Directory.Build.props (ignored by git) or with -p:Sts2Path=...
     -->
     <!-- OS Detection -->
     <PropertyGroup>

@@ -1,0 +1,11 @@
+{
+  "FONTSCALERMOD-MODE.title": "โหมดขนาดตัวอักษร",
+  "FONTSCALERMOD-MODE.percentage": "เปอร์เซ็นต์",
+  "FONTSCALERMOD-MODE.fixed": "ขนาดคงที่",
+  "FONTSCALERMOD-MODE.description": "เปอร์เซ็นต์จะขยายตัวอักษรทั้งหมด ขนาดคงที่จะขยายตัวอักษรที่เล็กกว่าให้มีขนาดเท่ากัน",
+  "FONTSCALERMOD-SIZE.title": "ขนาดตัวอักษร",
+  "FONTSCALERMOD-SIZE.description": "ปรับขนาดตัวอักษร ในกรอบเล็กๆ ตัวอักษรจะขยายเท่าที่มีพื้นที่พอ",
+  "FONTSCALERMOD-CARD_SIZE.title": "ขนาดตัวอักษรบนการ์ด",
+  "FONTSCALERMOD-CARD_SIZE.description": "ปรับขนาดตัวอักษรบนการ์ด ข้อความจะไม่ล้นออกนอกการ์ด ข้อความยาวจึงขยายได้น้อยกว่า",
+  "FONTSCALERMOD-CARD_SIZE.same": "เท่ากัน"
+}

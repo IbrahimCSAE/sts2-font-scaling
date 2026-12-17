@@ -1,0 +1,11 @@
+{
+  "FONTSCALERMOD-MODE.title": "文字サイズのモード",
+  "FONTSCALERMOD-MODE.percentage": "パーセント",
+  "FONTSCALERMOD-MODE.fixed": "固定サイズ",
+  "FONTSCALERMOD-MODE.description": "「パーセント」はすべての文字を拡大する。「固定サイズ」は小さい文字を同じ大きさまで拡大する。",
+  "FONTSCALERMOD-SIZE.title": "文字サイズ",
+  "FONTSCALERMOD-SIZE.description": "文字の大きさを調整する。小さな枠の中では、収まる範囲でのみ大きくなる。",
+  "FONTSCALERMOD-CARD_SIZE.title": "カードの文字サイズ",
+  "FONTSCALERMOD-CARD_SIZE.description": "カードの文字の大きさを調整する。カードからはみ出すことはないため、長い文章ほど拡大されにくい。",
+  "FONTSCALERMOD-CARD_SIZE.same": "同じ"
+}

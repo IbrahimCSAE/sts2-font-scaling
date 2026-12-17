@@ -1,0 +1,11 @@
+{
+  "FONTSCALERMOD-MODE.title": "Tryb rozmiaru tekstu",
+  "FONTSCALERMOD-MODE.percentage": "Procentowy",
+  "FONTSCALERMOD-MODE.fixed": "Stały rozmiar",
+  "FONTSCALERMOD-MODE.description": "Tryb procentowy powiększa cały tekst. Stały rozmiar powiększa mniejsze teksty do jednej wielkości.",
+  "FONTSCALERMOD-SIZE.title": "Rozmiar tekstu",
+  "FONTSCALERMOD-SIZE.description": "Dostosuj rozmiar tekstu. W małych polach tekst rośnie tylko na tyle, na ile się mieści.",
+  "FONTSCALERMOD-CARD_SIZE.title": "Rozmiar tekstu na kartach",
+  "FONTSCALERMOD-CARD_SIZE.description": "Dostosuj rozmiar tekstu na kartach. Tekst nigdy nie wychodzi poza kartę, więc długie teksty rosną mniej.",
+  "FONTSCALERMOD-CARD_SIZE.same": "Tak samo"
+}

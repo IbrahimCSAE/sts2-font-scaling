@@ -1,0 +1,11 @@
+{
+  "FONTSCALERMOD-MODE.title": "Mode Ukuran Teks",
+  "FONTSCALERMOD-MODE.percentage": "Persentase",
+  "FONTSCALERMOD-MODE.fixed": "Ukuran Tetap",
+  "FONTSCALERMOD-MODE.description": "Persentase memperbesar semua teks. Ukuran Tetap memperbesar teks yang lebih kecil ke satu ukuran.",
+  "FONTSCALERMOD-SIZE.title": "Ukuran Teks",
+  "FONTSCALERMOD-SIZE.description": "Ubah seberapa besar teks. Di kotak kecil, teks hanya membesar selama masih muat.",
+  "FONTSCALERMOD-CARD_SIZE.title": "Ukuran Teks Kartu",
+  "FONTSCALERMOD-CARD_SIZE.description": "Ubah ukuran teks pada kartu. Teks tidak pernah keluar dari kartu, jadi teks panjang membesar lebih sedikit.",
+  "FONTSCALERMOD-CARD_SIZE.same": "Sama"
+}

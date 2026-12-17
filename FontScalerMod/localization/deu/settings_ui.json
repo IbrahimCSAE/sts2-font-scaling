@@ -1,0 +1,11 @@
+{
+  "FONTSCALERMOD-MODE.title": "Textgrößen-Modus",
+  "FONTSCALERMOD-MODE.percentage": "Prozentual",
+  "FONTSCALERMOD-MODE.fixed": "Feste Größe",
+  "FONTSCALERMOD-MODE.description": "Prozentual vergrößert jeden Text. Feste Größe bringt kleineren Text auf eine einheitliche Größe.",
+  "FONTSCALERMOD-SIZE.title": "Textgröße",
+  "FONTSCALERMOD-SIZE.description": "Passe an, wie groß der Text ist. In kleinen Feldern wächst er nur, soweit er hineinpasst.",
+  "FONTSCALERMOD-CARD_SIZE.title": "Textgröße auf Karten",
+  "FONTSCALERMOD-CARD_SIZE.description": "Passe an, wie groß der Text auf Karten ist. Er ragt nie über die Karte hinaus, daher wachsen lange Texte weniger.",
+  "FONTSCALERMOD-CARD_SIZE.same": "Gleich"
+}

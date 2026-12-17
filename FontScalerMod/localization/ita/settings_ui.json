@@ -1,0 +1,11 @@
+{
+  "FONTSCALERMOD-MODE.title": "Modalità dimensione del testo",
+  "FONTSCALERMOD-MODE.percentage": "Percentuale",
+  "FONTSCALERMOD-MODE.fixed": "Dimensione fissa",
+  "FONTSCALERMOD-MODE.description": "Percentuale ingrandisce tutto il testo. Dimensione fissa porta i testi più piccoli a un'unica dimensione.",
+  "FONTSCALERMOD-SIZE.title": "Dimensione del testo",
+  "FONTSCALERMOD-SIZE.description": "Imposta la dimensione del testo. Nei riquadri piccoli cresce solo finché c'è spazio.",
+  "FONTSCALERMOD-CARD_SIZE.title": "Testo delle carte",
+  "FONTSCALERMOD-CARD_SIZE.description": "Imposta la dimensione del testo sulle carte. Il testo non esce mai dalla carta, quindi i testi lunghi crescono meno.",
+  "FONTSCALERMOD-CARD_SIZE.same": "Uguale"
+}

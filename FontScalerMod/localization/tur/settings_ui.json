@@ -1,0 +1,11 @@
+{
+  "FONTSCALERMOD-MODE.title": "Metin Boyutu Modu",
+  "FONTSCALERMOD-MODE.percentage": "Yüzde",
+  "FONTSCALERMOD-MODE.fixed": "Sabit Boyut",
+  "FONTSCALERMOD-MODE.description": "Yüzde tüm metinleri büyütür. Sabit Boyut daha küçük metinleri aynı boyuta getirir.",
+  "FONTSCALERMOD-SIZE.title": "Metin Boyutu",
+  "FONTSCALERMOD-SIZE.description": "Metnin ne kadar büyük olacağını ayarla. Küçük kutularda metin yalnızca sığdığı kadar büyür.",
+  "FONTSCALERMOD-CARD_SIZE.title": "Kart Metni Boyutu",
+  "FONTSCALERMOD-CARD_SIZE.description": "Kartlardaki metnin boyutunu ayarla. Metin asla karttan taşmaz, bu yüzden uzun metinler daha az büyür.",
+  "FONTSCALERMOD-CARD_SIZE.same": "Aynı"
+}
